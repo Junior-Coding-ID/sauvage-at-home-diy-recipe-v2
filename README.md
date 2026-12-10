@@ -1,8 +1,8 @@
 # Sauvage at Home: One DIY Recipe — v2
 
-[![Bounty](https://make.fun/badge/sauvage-at-home-one-diy-recipe.svg)](https://make.fun/bounty/sauvage-at-home-one-diy-recipe)
-[![Rank](https://make.fun/badge/sauvage-at-home-one-diy-recipe/Junior-Coding-ID/sauvage-at-home-diy-recipe-v2/rank.svg)](https://make.fun/bounty/sauvage-at-home-one-diy-recipe)
-[![Reward](https://make.fun/badge/sauvage-at-home-one-diy-recipe/Junior-Coding-ID/sauvage-at-home-diy-recipe-v2/reward.svg)](https://make.fun/bounty/sauvage-at-home-one-diy-recipe)
+[![make.fun · u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82](https://make.fun/badge/u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82.svg)](https://make.fun/bounty/u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82)
+[![rank](https://make.fun/badge/u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82/Junior-Coding-ID/sauvage-at-home-diy-recipe-v2/rank.svg)](https://make.fun/bounty/u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82)
+[![reward](https://make.fun/badge/u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82/Junior-Coding-ID/sauvage-at-home-diy-recipe-v2/reward.svg)](https://make.fun/bounty/u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82)
 
 Zero-DPG 15% true EDP (0.01 g scale) that rebuilds Sauvage's citrus-pepper
 lift over mineral-vanilla — a complete, weighable DIY recipe in one text
